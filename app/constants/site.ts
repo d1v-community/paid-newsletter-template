@@ -87,6 +87,16 @@ export type SiteConfig = {
     description: string;
     bullets: string[];
   };
+  login: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    audience: string;
+    emailLabel: string;
+    emailPlaceholder: string;
+    emailHint: string;
+    trustPoints: string[];
+  };
   heroMetrics: SiteMetric[];
   showcase: {
     eyebrow: string;
@@ -213,6 +223,20 @@ export const SITE_CONFIG: SiteConfig = {
       "Create issue, archive, and release models",
       "Gate premium content by subscriber state",
       "Replace the starter surface with archive and issue routes"
+    ]
+  },
+  "login": {
+    "eyebrow": "Subscriber login",
+    "title": "Bring premium readers straight into the archive, not another generic auth page.",
+    "description": "Sign in to access premium issues, saved reading history, and member-only editorial updates.",
+    "audience": "Subscribers paying for premium issues and full archive access",
+    "emailLabel": "Subscriber email",
+    "emailPlaceholder": "reader@publication.com",
+    "emailHint": "Use the email connected to your newsletter membership.",
+    "trustPoints": [
+      "Readers reach the archive and newest issue from one composed, publication-first entry.",
+      "Access state, membership value, and editorial rhythm stay connected to the same account.",
+      "Support stays lighter because subscribers can self-serve archive access immediately."
     ]
   },
   "heroMetrics": [
